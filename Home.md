@@ -1,4 +1,4 @@
-#three in memory sorted dict capration
+#three in memory sorted dict comparation
 1. skip list
     * compilation
     ```
