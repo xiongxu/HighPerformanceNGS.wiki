@@ -17,7 +17,7 @@
     ```
     ./map_kseq ~/data/TS11N_L1_R1.fastq.gz.1000000.gz > fastq
     ```
-3. bree
+3. btree
     * compilation
     ```
     gcc -g -O3 -Wall kbtree_kseq.c -o kbtree_kseq -lz
